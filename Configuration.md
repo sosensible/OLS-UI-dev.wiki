@@ -17,3 +17,23 @@ This is the guide to how to set up a new site based on a zip, fork, or other dis
 * Create a collection
   * set the `Authorization` type as `Bearer Token`. (Make sure you have the environment you just set selected.
   * set the token value as `{{SUPABASE_KEY}}`
+
+## Prisma Configuration [Docs](https://supabase.com/docs/guides/integrations/prisma)
+
+* 
+
+## Supabase CLI configuration
+
+* [Install Supabase CLI](https://supabase.com/docs/reference/cli/introduction)
+* Use Local Environment ... or
+* Use Remote Environment
+  * \> `supabase login`
+    * manage the token well
+  * \> `supabase link --project-ref [ref # for project]`
+    * password can be reset if not known at _Project Settings \> Database_ (and press reset before setting the CLI)
+    * ** [generating types](https://supabase.com/docs/guides/api/generating-types) or use package.json script `yarn gen:ts`
+
+Notes: 
+* [VS Code SQLite Viewer Extension](https://marketplace.visualstudio.com/items?itemName=qwtel.sqlite-viewer)
+* [Prisma Accelerate](https://www.prisma.io/data-platform/accelerate)
+
